@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kukkala Adiganapathi | Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body{
+  background:#0f172a;
+  color:#fff;
+}
+
+header{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+header h1{
+  font-size:50px;
+  animation: slideDown 1.2s ease;
+}
+
+header h3{
+  color:#38bdf8;
+  margin:15px 0;
+  animation: fadeIn 2s ease;
+}
+
+header p{
+  max-width:600px;
+  animation: fadeIn 3s ease;
+}
+
+.btn{
+  margin-top:20px;
+  padding:10px 25px;
+  background:#38bdf8;
+  border:none;
+  border-radius:25px;
+  color:#000;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#0ea5e9;
+  transform:scale(1.05);
+}
+
+section{
+  padding:80px 10%;
+}
+
+.section-title{
+  font-size:32px;
+  margin-bottom:40px;
+  border-left:5px solid #38bdf8;
+  padding-left:15px;
+}
+
+.card{
+  background:#1e293b;
+  padding:25px;
+  border-radius:12px;
+  margin-bottom:20px;
+  transition:0.4s;
+  opacity:0;
+  transform:translateY(40px);
+}
+
+.card.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.card:hover{
+  transform:scale(1.03);
+  box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+.skills span{
+  display:inline-block;
+  background:#38bdf8;
+  color:#000;
+  padding:8px 15px;
+  border-radius:20px;
+  margin:5px;
+  font-weight:bold;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  background:#020617;
+  font-size:14px;
+}
+
+@keyframes slideDown{
+  from{opacity:0; transform:translateY(-50px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes fadeIn{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Kukkala Adiganapathi</h1>
+  <h3>Software Engineer | MERN Stack | Data Analytics</h3>
+  <p>A highly motivated MCA student passionate about full-stack development,
+  data visualization, and solving real-world problems using technology.</p>
+  <a href="#about"><button class="btn">Explore Portfolio</button></a>
+</header>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="card">
+    <p>Currently pursuing Master of Computer Applications (2024–2026).
+    Strong foundation in programming, web development and data analytics.
+    Passionate about building scalable web applications and insightful dashboards.</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="card skills">
+    <span>C</span>
+    <span>Java</span>
+    <span>Python</span>
+    <span>SQL</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>MongoDB</span>
+    <span>Express.js</span>
+    <span>React</span>
+    <span>Node.js</span>
+    <span>Power BI</span>
+    <span>Tableau</span>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Internship Experience</h2>
+
+  <div class="card">
+    <h3>MERN Stack Intern – ADHOC Network Tech</h3>
+    <p>Worked on responsive web applications using MongoDB, Express.js, React, Node.js.
+    Built forms, media integration, and simple backend connectivity.
+    Improved front-end design and layout structuring.</p>
+  </div>
+
+  <div class="card">
+    <h3>Power BI & Tableau – Kayzen Solutions Pvt Ltd</h3>
+    <p>Created interactive dashboards, implemented DAX formulas,
+    performed data cleaning & modeling.
+    Delivered business insights through visual storytelling.</p>
+  </div>
+
+</section>
+
+<section>
+  <h2 class="section-title">Projects</h2>
+
+  <div class="card">
+    <h3>Community Water Facility Project</h3>
+    <p>Worked on improving access to safe drinking water in rural areas.
+    Helped assess facilities, repair pipelines, install filters,
+    and raise awareness about water conservation.</p>
+  </div>
+
+</section>
+
+<section>
+  <h2 class="section-title">Certifications</h2>
+
+  <div class="card">
+    <ul>
+      <li>Pearson MePro – Level 10 Expert</li>
+      <li>Cisco Python Essentials 1 & 2</li>
+      <li>Cisco C Essentials & Advanced C</li>
+      <li>IBM Enterprise Data Science</li>
+      <li>IBM Journey to Cloud</li>
+    </ul>
+  </div>
+
+</section>
+
+<section>
+  <h2 class="section-title">Contact</h2>
+  <div class="card">
+    <p><b>Email:</b> kukkalaadiganapathi@gmail.com</p>
+    <p><b>Phone:</b> +91 9676813825</p>
+    <p><b>LinkedIn:</b> linkedin.com/in/ganapathi13</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Kukkala Adiganapathi | Designed with Passion 🚀
+</footer>
+
+<script>
+// Scroll animation
+const cards = document.querySelectorAll('.card');
+
+window.addEventListener('scroll', ()=>{
+  cards.forEach(card=>{
+    const cardTop = card.getBoundingClientRect().top;
+    if(cardTop < window.innerHeight - 100){
+      card.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
